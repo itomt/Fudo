@@ -1,0 +1,22 @@
+code {
+  background-color: #eee;
+  /* border-radius: 3px; */
+  font-family: Consolas, courier, monospace;
+  padding: 0 0px;
+}
+
+.sign {
+  background-color:pink;
+}
+
+.exp {
+  background-color:lemonchiffon;
+}
+
+.frac {
+  background-color:lavender;
+}
+
+.big-text {
+  font-size: 18px;
+}

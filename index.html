@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>IEEE 754 - binary64</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <section class="container">
+      <div>
+        <input type="text" id="id_txt_value"></input>
+        <button type="button" id="id_btn_zero">0</button>
+        <button type="button" id="id_btn_preset">2^53</button>
+        <button type="button" id="id_btn_dec2">-2</button>
+        <button type="button" id="id_btn_dec1">-1</button>
+        <button type="button" id="id_btn_inc1">+1</button>
+        <button type="button" id="id_btn_inc2">+2</button>
+
+        <p>
+          <code id="id_code_sign" class="sign"></code><code id="id_code_exp" class="exp"></code><code id="id_code_frac" class="frac"></code>
+        </p>
+        <p class="big-text">
+          <code id="id_code_sign2" class="sign"></code> 1.<code id="id_code_frac2" class="frac"></code><sub>(2)</sub> * 2 <sup>(<code id="id_code_exp2" class="exp"></code> - 1023)</sup>
+        </p>
+      </div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
